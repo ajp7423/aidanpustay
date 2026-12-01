@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aidan Pustay</title>
+    <meta name="description" content="Aidan Pustay's portfolio of software development, usability, and Information Sciences and Technology coursework.">
     <link rel="stylesheet" href="style.css">
-</head>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-YVLQK0965C"></script>
 <script>
@@ -15,42 +15,78 @@
 
   gtag('config', 'G-YVLQK0965C');
 </script>
+</head>
 <body>
     <header>
-        <nav id="navbar">
+        <nav id="navbar" aria-label="Main navigation">
             <a href="index.html" id="site-name">Aidan Pustay</a>
             <div id="ul-wrapper">
                 <ul>
-                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
                     <li><a href="resume.html">Resume</a></li>
                     <li><a href="coursework.html">Coursework</a></li>
                     <li><a href="https://www.linkedin.com/in/aidan-pustay/" target="_blank" aria-label="LinkedIn Profile"><img src="images/linkedinlogo.png" alt="LinkedIn Logo" id="linkedInImg"></a></li>
+                    <li><button id="theme-toggle" type="button" aria-pressed="false" hidden>Light mode</button></li>
                 </ul>
             </div>
         </nav>
     </header>
-    <main>
-        <div id="body-wrapper">
-            <img src="images/techy-bg.png" alt="abstract technology background pattern" id="techy-bg">
-                <div id="text-wrapper">
-                    <h1 id="title">Aidan Pustay</h1>
-                    <p>
-                        I am a junior at Penn State University majoring in Information Sciences and Technology (IST). My academic focus 
-                        is on understanding information, systems, and the technological environment as a whole, and how to apply that knowledge in 
-                        different contexts.
-                    </p>
-                    <p>
-                        In addition to my coursework, I am teaching myself software development. I have a particular interest in 
-                        web and full-stack development, and have knowledge in JavaScript, HTML, CSS, Python, and Java. Understanding these concepts
-                        allows me to better apply what I learn in class and have a broader knowledge base to use in different situations.
-                    </p>
-                    <p>
-                        My skillset combines systems thinking, problem-solving, and hands-on technical skills, allowing me to 
-                        attack problems from both a conceptual and practical standpoint. I am a self-motivated and hard-working 
-                        individual who is driven to continuously learn and improve.
-                    </p>
+    <main class="home">
+        <section id="body-wrapper" aria-labelledby="about-title">
+            <div id="text-wrapper">
+                <h1 id="title">Aidan Pustay</h1>
+                <h2 id="about-title">About Me</h2>
+                <p>I am an Information Sciences and Technology student at Penn State University, with an interest in software development, systems integration, and user-centered technology. My education focuses on understanding how information, people, and technology interact and applying that knowledge to solve real-world problems.</p>
+                <p>Beyond the classroom, I actively develop my technical skills through independent and collaborative projects. My experience includes developing a mobile basketball stat-tracking application, building an AI-powered sports league management solution, and leading a team usability evaluation that resulted in improvements to a live website.</p>
+                <p>I enjoy exploring new technologies, solving complex problems, and building practical solutions that create meaningful value for users and organizations.</p>
+            </div>
+            <img src="images/techy-bg.png" alt="" id="techy-bg">
+        </section>
+
+        <section class="portfolio-section" aria-labelledby="skills-title">
+            <h2 id="skills-title">Technical Skills</h2>
+            <div class="card-grid">
+                <div class="portfolio-card">
+                    <h3>Web Development</h3>
+                    <ul class="skill-list" role="list">
+                        <li>HTML</li><li>CSS</li><li>JavaScript</li>
+                    </ul>
                 </div>
-        </div>
+                <div class="portfolio-card">
+                    <h3>Programming & Tools</h3>
+                    <ul class="skill-list" role="list">
+                        <li>Java</li><li>Python</li><li>SQL</li><li>Git</li><li>AI prototyping</li>
+                    </ul>
+                </div>
+                <div class="portfolio-card">
+                    <h3>UX & Product</h3>
+                    <ul class="skill-list" role="list">
+                        <li>User-centered design</li><li>Usability testing</li><li>Requirements analysis</li><li>Wireframing</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="portfolio-section" id="projects" aria-labelledby="projects-title">
+            <h2 id="projects-title">Projects</h2>
+            <div class="card-grid">
+                <a class="portfolio-card project-card" href="resume.html#basketball-project" aria-labelledby="basketball-title">
+                    <p class="project-context">Personal project</p>
+                    <h3 id="basketball-title">Basketball Stat-Tracking App</h3>
+                    <p>Developing a mobile app for recreational and pickup players. Created wireframes for the app and began building a companion HTML and CSS website to showcase it and collect feedback.</p>
+                </a>
+                <a class="portfolio-card project-card" href="resume.html#ibm-project" aria-labelledby="ibm-title">
+                    <p class="project-context">Industry Immersion</p>
+                    <h3 id="ibm-title">IBM SkillsBuild – AI Experiential Learning Lab</h3>
+                    <p>Prototyped an AI scheduling tool to help sports league organizers detect and resolve conflicts. The program selected the project for a presentation to IBM leaders.</p>
+                </a>
+                <a class="portfolio-card project-card" href="resume.html#usability-project" aria-labelledby="usability-title">
+                    <p class="project-context">Penn State team lead</p>
+                    <h3 id="usability-title">Usability Analysis &amp; Web Redesign</h3>
+                    <p>Led a usability evaluation of a live website, documented accessibility and navigation issues, and presented recommendations that were implemented on the site.</p>
+                </a>
+            </div>
+        </section>
     </main>
     <footer>
         <span id="footer-name">Aidan Pustay</span>

@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aidan Pustay - Coursework</title>
     <link rel="stylesheet" href="style.css">
-</head>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-YVLQK0965C"></script>
 <script>
@@ -15,16 +14,18 @@
 
   gtag('config', 'G-YVLQK0965C');
 </script>
+</head>
 <body>
     <header>
-        <nav id="navbar">
+        <nav id="navbar" aria-label="Main navigation">
             <a href="index.html" id="site-name">Aidan Pustay</a>
             <div id="ul-wrapper">
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="resume.html">Resume</a></li>
-                    <li><a href="coursework.html">Coursework</a></li>
+                    <li><a href="coursework.html" aria-current="page">Coursework</a></li>
                     <li><a href="https://www.linkedin.com/in/aidan-pustay/" target="_blank" aria-label="LinkedIn Profile"><img src="images/linkedinlogo.png" alt="LinkedIn Logo" id="linkedInImg"></a></li>
+                    <li><button id="theme-toggle" type="button" aria-pressed="false" hidden>Light mode</button></li>
                 </ul>
             </div>
         </nav>
@@ -33,25 +34,27 @@
         <h1 id="coursework-title">Coursework</h1>
         <div id="coursework-wrapper">
             <section class="coursework-section">
-                <h2 class="coursework-title">Programming & Development</h2>
+                <h2 class="coursework-title">Programming &amp; Design</h2>
                     <ul>
                         <li>IST 242 - Intermediate Object-Oriented Application Development (Java)</li>
                         <li>HCDD 331 - Human-Centered Design and Development</li>
                         <li>IST 140 - Intro to App Development (Python)</li>
+                        <li>IST 256 - Programming for the Web</li>
                     </ul>
             </section>
 
             <section class="coursework-section">
-                <h2 class="coursework-title">System Infrastructure</h2>
+                <h2 class="coursework-title">Computer Systems</h2>
                     <ul>
                         <li>IST 210 - Organization of Data (SQL)</li>
                         <li>IST 220 - Networks & Telecommunications</li>
                         <li>CYBER 100 - Computer Systems Literacy</li>
+                        <li>ETI 420 - Fundamentals of Systems and Enterprise Integration</li>
                     </ul>
             </section>
 
             <section class="coursework-section">
-                <h2 class="coursework-title">Systems Analysis & Organizational Context</h2>
+                <h2 class="coursework-title">IT &amp; Organizations</h2>
                     <ul>
                         <li>IST 431 - The Information Environment</li>
                         <li>IST 432 - Legal and Regulatory Environment of IST</li>
@@ -62,7 +65,7 @@
             </section>
 
             <section class="coursework-section">
-                <h2 class="coursework-title">Quantitative</h2>
+                <h2 class="coursework-title">Math &amp; Statistics</h2>
                     <ul>
                         <li>IST 230 - Discrete Mathematics</li>
                         <li>STAT 200 - Elementary Statistics</li>
@@ -71,19 +74,9 @@
             </section>
 
             <section class="secondary-coursework-section">
-                <h2 class="secondary-coursework-title">Enrolled Fall 2026</h2>
-                    <ul>
-                        <li>IST 256 - Programming for the Web</li>
-                        <li>DS 120 - Scripting for Data Sciences</li>
-                        <li>ETI 420 - Fundamentals of Systems and Enterprise Integration</li>
-                    </ul>
-            </section>
-
-            <section class="secondary-coursework-section">
                 <h2 class="secondary-coursework-title">Planned Spring 2027</h2>
                     <ul>
                         <li>IST 440W – IST Integration and Problem Solving</li>
-                        <li>ETI 421 - Advanced Enterprise Integration</li>
                         <li>ETI 300W - Development and Documentation of Enterprise Web (AWS, Linux, SQL) [CLOUD COMPUTING]</li>
                     </ul>
             </section>

@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aidan Pustay - Resume</title>
     <link rel="stylesheet" href="style.css">
-</head>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-YVLQK0965C"></script>
 <script>
@@ -15,16 +14,18 @@
 
   gtag('config', 'G-YVLQK0965C');
 </script>
+</head>
 <body>
     <header>
-        <nav id="navbar">
+        <nav id="navbar" aria-label="Main navigation">
             <a href="index.html" id="site-name">Aidan Pustay</a>
             <div id="ul-wrapper">
                 <ul>
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="resume.html" aria-current="page">Resume</a></li>
                     <li><a href="coursework.html">Coursework</a></li>
-                    <li><a href="https://www.linkedin.com/in/aidan-pustay/" target="_blank" aria-label="LinkedIn Profile"><img src="images/linkedinlogo.png" alt="LinkedIn Logo" id="linkedInImg"></a>
+                    <li><a href="https://www.linkedin.com/in/aidan-pustay/" target="_blank" aria-label="LinkedIn Profile"><img src="images/linkedinlogo.png" alt="LinkedIn Logo" id="linkedInImg"></a></li>
+                    <li><button id="theme-toggle" type="button" aria-pressed="false" hidden>Light mode</button></li>
                 </ul>
             </div>
         </nav>
@@ -35,42 +36,41 @@
             <section>
                 <h2 class="section-title">Education</h2>
                 <div id="college">
-                    <b>The Pennsylvania State University</b>, University Park, PA, 16802 <br>
+                    <b>The Pennsylvania State University</b>, University Park, PA<br>
                     Information Sciences and Technology, BS, GPA 3.91<br>
-                    Expected Graduation May 2027 
+                    Expected Graduation Aug 2027
                 </div>
             </section>
-
-            <section>
-                <h2 class="section-title">Certifications</h2>
-                    <div class="exp-heading">
-                        <span><b>IBM SkillsBuild – AI Experiential Learning Lab</b></span>
-                        <span class="exp-date">Expected Completion May 2025</span>
-                    </div>    
-                    <ul>
-                        <li>Developing an agentic AI prototype to support volunteer sports league organizers with scheduling, referee 
-                            assignment, and field coordination</li>
-                        <li>Using IBM watsonx to manage dynamic constraints such as availability changes and resource conflicts</li>
-                    </ul>            
-            </section>
-
 
             <section>
                 <h2 class="section-title">Projects</h2>
-                <div class="experience">
+                <div class="experience" id="ibm-project">
                     <div class="exp-heading">
-                        <span><b>Web and App Development of Casual Basketball Stat-Keeping App</b> - Personal</span>
-                        <span class="exp-date">Aug 2025 – Present</span>    
+                        <span><b>IBM SkillsBuild – AI Experiential Learning Lab</b> - Industry Immersion</span>
+                        <span class="exp-date">Feb 2026 - May 2026</span>
                     </div>
                     <ul>
-                        <li>Developing a mobile basketball stat-tracking application for recreational and pickup players</li>
-                        <li>Designing core app features including player management, live stat entry, and game summaries</li>
-                        <li>Created wireframes to plan app screens, user flows, and core interactions</li>
-                        <li>Building a companion website using HTML and CSS to showcase the app and collect feedback</li>
+                        <li>Designed and prototyped an AI solution to reduce the administrative workload of sports league organizers</li>
+                        <li>Translated scheduling challenges and user needs into workflows for managing team, referee, field, and weather constraints</li>
+                        <li>Developed automated conflict detection and resolution features to reduce manual coordination and improve scheduling efficiency</li>
+                        <li>Recognized as one of the program’s top projects and selected to present the solution to IBM leaders</li>
                     </ul>
                 </div>
 
-                <div class="experience">
+                <div class="experience" id="basketball-project">
+                    <div class="exp-heading">
+                        <span><b>App/Web Developer (Independent)</b> - Pickup Basketball Stat Tracker App</span>
+                        <span class="exp-date">Aug 2025 - Present</span>
+                    </div>
+                    <ul>
+                        <li>Designed and developed a mobile product for recreational basketball players, owning the project from initial concept and requirements through testing and release preparation</li>
+                        <li>Translated user needs into features including team creation, customizable stat tracking, live game management, and post-game summaries</li>
+                        <li>Conducted external user testing, gathered feedback, and iteratively improved functionality and usability based on tester experiences</li>
+                        <li>Managed Google Play release preparation, including production testing, store configuration, and platform requirements</li>
+                    </ul>
+                </div>
+
+                <div class="experience" id="java-project">
                     <div class="exp-heading">
                         <span><b>Cops & Robbers - 2D Java Game (Team Project)</b> - Penn State Abington</span>
                         <span class="exp-date">Spring 2025</span>
@@ -83,18 +83,16 @@
                     </ul>
                 </div>
 
-                <div class="experience">
+                <div class="experience" id="usability-project">
                     <div class="exp-heading">
-                        <span><b>Usability Analysis & Web Redesign (Team Leader)</b> - Penn State University</span>
-                        <span class="exp-date">Fall 2025</span>
+                        <span><b>Usability Analysis &amp; Web Redesign (Team Leader)</b> - Andrew Pustay Photo</span>
+                        <span class="exp-date">Aug 2025 - Dec 2025</span>
                     </div>
                     <ul>
-                        <li>Led a team-based usability evaluation of a live website, coordinating tasks and deadlines </li>
-                        <li>Identified and documented usability and accessibility issues through task analysis and testing, improving system 
-                            clarity and user experience</li>
-                        <li>Authored a formal usability report with prioritized recommendations for navigation and content clarity</li>
-                        <li>Presented actionable design suggestions that were implemented on the live site</li>
-                        <li>Collaborated with stakeholders to validate changes against usability best practices</li>
+                        <li>Led a team-based usability evaluation of a live website, coordinating responsibilities, project milestones, and deadlines</li>
+                        <li>Evaluated user workflows through usability testing, task analysis, accessibility review, and user feedback</li>
+                        <li>Translated research findings into recommendations addressing usability and accessibility issues</li>
+                        <li>Presented findings through a formal stakeholder-focused report and collaborated on implementation of recommended improvements</li>
                     </ul>
                 </div>
             </section>
@@ -103,14 +101,11 @@
                 <h2 class="section-title">Experience</h2>
                 <div class="experience">
                     <div class="exp-heading">
-                        <span><b>Cook/Waiter</b> - Friendly's Restaurant, Langhorne, PA</span>
-                        <span class="exp-date">May 2024 - Present</span>
+                        <span><b>Cook/Waiter</b> - Friendly's Restaurant, Langhorne, PA (Seasonal)</span>
+                        <span class="exp-date">Mar 2024 - Present</span>
                     </div>
                     <ul>
-                        <li>Maintained efficient operations during high-volume shifts, demonstrating reliability, multitasking, and 
-                            customer-focused problem solving</li>
-                        <li>Collaborated with kitchen staff and front-of-house team to ensure timely food delivery and efficient service</li>
-                        <li>Prepared a variety of menu items following standard recipes and presentation guidelines</li>
+                        <li>Maintained efficient operations during high-volume shifts while delivering strong customer service</li>
                     </ul>
                 </div>
 
@@ -131,8 +126,8 @@
                 <h2 class="section-title">Skills</h2>
                 <div id="skills-section">
                     <ul>
-                        <li><b>Software & Development</b>: AI Prototyping (watsonx), JavaScript, HTML, CSS, Java, Python, SQL, Git</li>
-                        <li><b>UX and Product</b>: User-Centered Design, Usability Testing, Requirements Analysis, Wireframing</li>
+                        <li><b>Business &amp; UX</b>: Requirements Analysis, User-Centered Design, Usability Testing, Accessibility Testing, Wireframing, Stakeholder Communication</li>
+                        <li><b>Technical</b>: JavaScript, HTML/CSS, Python, SQL, Git, AWS, Windows &amp; macOS, Java, AI Prototyping (watsonx)</li>
                         <li><b>Professional</b>: Technical Communication, Team Leadership, Collaboration</li>
                     </ul>
                 </div>
@@ -140,8 +135,8 @@
                 <h2 class="section-title">Accomplishments</h2>
                 <div id="accomplishments-section">
                     <ul>
-                        <li><b>Dean’s List</b> (<i>Fall 2023, Spring 2024, Fall 2024, Spring 2025, Fall 2025</i>)</li>
-                        <li><b>Richard C. Assetto Scholar</b>: Awarded by College of IST for Academic Excellence (<i>Fall 2025 - Present</i>)</li>
+                        <li><b>Dean’s List</b> (5 of 6 semesters: <i>Fall 2023, Spring 2024, Fall 2024, Spring 2025, Fall 2025</i>)</li>
+                        <li><b>Richard C. Assetto Scholar</b>: Awarded by College of IST for Academic Excellence (<i>Aug 2025 - Aug 2026</i>)</li>
                         <li><b>Danaher Lynch Family Foundation Scholar</b>: Competitive Community Service Scholarship (<i>2019–2023</i>)</li>
                     </ul>
                 </div>
